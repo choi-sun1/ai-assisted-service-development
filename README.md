@@ -10,7 +10,7 @@
 
 **서버가 재알림 요청 세 건을 모두 수락했다면, 몇 명의 휴대폰에 도착했을까요?**
 
-[판단 과정과 Codex에 다시 할 질문](docs/01-why-vibe-coding.md) · [구현](examples/01-reminders/reminders.ts) · [테스트 9개](examples/01-reminders/reminders.test.ts)
+[티스토리 1편 바로가기](https://choi-sun1.tistory.com/52) · [판단 과정과 Codex에 다시 할 질문](docs/01-why-vibe-coding.md) · [구현](examples/01-reminders/reminders.ts) · [테스트 9개](examples/01-reminders/reminders.test.ts)
 
 ### 독서모임 공지로 재현해 보기
 

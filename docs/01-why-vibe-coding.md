@@ -1,4 +1,4 @@
-[← 저장소 첫 화면](../README.md)
+[← 저장소 첫 화면](../README.md) · [티스토리 1편 바로가기](https://choi-sun1.tistory.com/52)
 
 # 01 · 진행률 75%에서 다시 물어본 것
 
