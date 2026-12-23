@@ -6,6 +6,7 @@
   "engines": { "node": ">=24" },
   "scripts": {
     "demo": "node examples/01-reminders/demo.ts",
-    "test": "node --test examples/01-reminders/reminders.test.ts"
+    "demo:02": "node examples/02-app-scope/demo.ts",
+    "test": "node --test examples/01-reminders/reminders.test.ts examples/02-app-scope/scope.test.ts"
   }
 }
