@@ -17,7 +17,7 @@
 
 첫 번째 경우에는 원래 알림이 그대로 남았습니다. 본문도, 미확인 개수도, 1편의 함수로 구한 재알림 대상도 같습니다. **어떤 알림이 읽음으로 바뀌었는지** 확인해야 차이가 보입니다.
 
-[기존 코드 분석 과정과 재구성한 질문](docs/03-codebase-analysis.md) · [구현](examples/03-codebase-analysis/notice.ts) · [실험 데이터](examples/03-codebase-analysis/experiment.ts) · [데모](examples/03-codebase-analysis/demo.ts) · [테스트 9개](examples/03-codebase-analysis/notice.test.ts)
+[티스토리 3편 바로가기](https://choi-sun1.tistory.com/57) · [기존 코드 분석 과정과 재구성한 질문](docs/03-codebase-analysis.md) · [구현](examples/03-codebase-analysis/notice.ts) · [실험 데이터](examples/03-codebase-analysis/experiment.ts) · [데모](examples/03-codebase-analysis/demo.ts) · [테스트 9개](examples/03-codebase-analysis/notice.test.ts)
 
 ```sh
 node examples/03-codebase-analysis/demo.ts

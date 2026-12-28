@@ -1,4 +1,4 @@
-[← 저장소 첫 화면](../README.md) · [구현](../examples/03-codebase-analysis/notice.ts) · [실험 데이터](../examples/03-codebase-analysis/experiment.ts) · [데모](../examples/03-codebase-analysis/demo.ts) · [테스트 9개](../examples/03-codebase-analysis/notice.test.ts)
+[← 저장소 첫 화면](../README.md) · [티스토리 3편 바로가기](https://choi-sun1.tistory.com/57) · [구현](../examples/03-codebase-analysis/notice.ts) · [실험 데이터](../examples/03-codebase-analysis/experiment.ts) · [데모](../examples/03-codebase-analysis/demo.ts) · [테스트 9개](../examples/03-codebase-analysis/notice.test.ts)
 
 # 03 · 미확인 알림이 한 건 줄었다. 어떤 알림이었을까?
 
