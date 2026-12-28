@@ -2,7 +2,27 @@
 
 웹 서비스를 만들던 제가 Codex와 함께 Android 앱을 개발하면서 어떤 판단을 내렸는지 기록합니다. [개발 블로그](https://choi-sun1.tistory.com/)에서 다룬 문제를 작은 TypeScript 예제로 옮겨, 누구나 같은 조건에서 결과를 확인할 수 있게 했습니다.
 
-두 예제 모두 공개용으로 새로 작성한 TypeScript 코드와 가상 데이터를 사용합니다. Node.js 24 이상에서 외부 패키지나 계정 없이 실행할 수 있습니다.
+모든 예제는 공개용으로 새로 작성한 TypeScript 코드와 가상 데이터를 사용합니다. Node.js 24 이상에서 외부 패키지나 계정 없이 실행할 수 있습니다.
+
+## 앱 개발일지 #03 · Codex에게 코드를 작성하기 전에 기존 프로젝트부터 분석하게 했다
+
+**본문이 열리고 미확인 알림이 두 건에서 한 건으로 줄었습니다. 의도한 알림이 읽음으로 바뀌었을까요?**
+
+독서모임 8번 회원이 앱에서 42번 공지를 열었습니다. 기존 알림에는 웹 원문 주소가 들어 있습니다. 테스트용으로 앱 요청 주소를 넣은 알림을 하나 더 만들어 두고, 알림을 찾는 기준만 바꿔 봤습니다.
+
+| 알림을 찾는 기준 | 미확인 | 남은 알림의 주소 | 재알림 대상 |
+| --- | ---: | --- | --- |
+| 앱이 요청한 주소로 찾은 경우 | 1건 | `/notices/42` | 9번, 10번 |
+| 기존 웹 원문 주소로 찾은 경우 | 1건 | `/api/notices/42` | 9번, 10번 |
+
+첫 번째 경우에는 원래 알림이 그대로 남았습니다. 본문도, 미확인 개수도, 1편의 함수로 구한 재알림 대상도 같습니다. **어떤 알림이 읽음으로 바뀌었는지** 확인해야 차이가 보입니다.
+
+[기존 코드 분석 과정과 재구성한 질문](docs/03-codebase-analysis.md) · [구현](examples/03-codebase-analysis/notice.ts) · [실험 데이터](examples/03-codebase-analysis/experiment.ts) · [데모](examples/03-codebase-analysis/demo.ts) · [테스트 9개](examples/03-codebase-analysis/notice.test.ts)
+
+```sh
+node examples/03-codebase-analysis/demo.ts
+node --test examples/03-codebase-analysis/notice.test.ts
+```
 
 ## 앱 개발일지 #02 · AI에게 개발을 맡기기 전에 내가 먼저 결정해야 했던 것들
 
