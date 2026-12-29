@@ -1,4 +1,4 @@
-[← 저장소 첫 화면](../README.md) · [구현](../examples/04-react-and-capacitor/attachment.ts) · [실험 데이터](../examples/04-react-and-capacitor/experiment.ts) · [데모](../examples/04-react-and-capacitor/demo.ts) · [테스트 9개](../examples/04-react-and-capacitor/attachment.test.ts)
+[← 저장소 첫 화면](../README.md) · [티스토리 4편 바로가기](https://choi-sun1.tistory.com/59) · [구현](../examples/04-react-and-capacitor/attachment.ts) · [실험 데이터](../examples/04-react-and-capacitor/experiment.ts) · [데모](../examples/04-react-and-capacitor/demo.ts) · [테스트 9개](../examples/04-react-and-capacitor/attachment.test.ts)
 
 # 04 · 웹에서 버튼 이름을 바꾸면 설치된 앱에서도 바뀔까?
 

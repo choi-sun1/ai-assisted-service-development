@@ -18,7 +18,7 @@
 
 회원 번호만 비교하도록 바꾸니 테스트 9개 중 마지막 상황을 확인하는 한 개만 실패했습니다. **같은 계정으로 돌아와도 이전 로그인에서 시작한 작업은 끝내기로 했습니다.**
 
-[기술 선택 과정과 비교 실험](docs/04-react-and-capacitor.md) · [구현](examples/04-react-and-capacitor/attachment.ts) · [실험 데이터](examples/04-react-and-capacitor/experiment.ts) · [데모](examples/04-react-and-capacitor/demo.ts) · [테스트 9개](examples/04-react-and-capacitor/attachment.test.ts)
+[티스토리 4편 바로가기](https://choi-sun1.tistory.com/59) · [기술 선택 과정과 비교 실험](docs/04-react-and-capacitor.md) · [구현](examples/04-react-and-capacitor/attachment.ts) · [실험 데이터](examples/04-react-and-capacitor/experiment.ts) · [데모](examples/04-react-and-capacitor/demo.ts) · [테스트 9개](examples/04-react-and-capacitor/attachment.test.ts)
 
 ```sh
 node examples/04-react-and-capacitor/demo.ts
