@@ -4,6 +4,27 @@
 
 모든 예제는 공개용으로 새로 작성한 TypeScript 코드와 가상 데이터를 사용합니다. Node.js 24 이상에서 외부 패키지나 계정 없이 실행할 수 있습니다.
 
+## 앱 개발일지 #04 · 웹 개발자가 React와 Capacitor로 앱을 만들기로 한 이유
+
+**파일을 누른 사람도 8번 회원, 다운로드가 끝났을 때 로그인한 사람도 8번 회원입니다. 이 파일을 열어도 될까요?**
+
+3편의 독서모임 공지에 PDF를 첨부했습니다. 화면에서 파일을 눌렀을 때의 열람 권한은 서버가 다시 확인합니다. 전송이 끝나고 뷰어를 열기 직전에는 앱이 확인할 일이 한 가지 더 있습니다.
+
+| 전송 중 일어난 일 | 전송 완료 | 뷰어 열기 요청 |
+| --- | ---: | ---: |
+| 로그인 유지 | 1회 | 1회 |
+| 로그아웃 | 1회 | 0회 |
+| 로그아웃 후 같은 회원이 다시 로그인 | 1회 | 0회 |
+
+회원 번호만 비교하도록 바꾸니 테스트 9개 중 마지막 상황을 확인하는 한 개만 실패했습니다. **같은 계정으로 돌아와도 이전 로그인에서 시작한 작업은 끝내기로 했습니다.**
+
+[기술 선택 과정과 비교 실험](docs/04-react-and-capacitor.md) · [구현](examples/04-react-and-capacitor/attachment.ts) · [실험 데이터](examples/04-react-and-capacitor/experiment.ts) · [데모](examples/04-react-and-capacitor/demo.ts) · [테스트 9개](examples/04-react-and-capacitor/attachment.test.ts)
+
+```sh
+node examples/04-react-and-capacitor/demo.ts
+node --test examples/04-react-and-capacitor/attachment.test.ts
+```
+
 ## 앱 개발일지 #03 · Codex에게 코드를 작성하기 전에 기존 프로젝트부터 분석하게 했다
 
 **본문이 열리고 미확인 알림이 두 건에서 한 건으로 줄었습니다. 의도한 알림이 읽음으로 바뀌었을까요?**
