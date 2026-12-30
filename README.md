@@ -17,7 +17,7 @@
 
 권한과 호출 횟수만 보면 두 결과는 같습니다. **등록할 기기의 운영체제**까지 검사해야 차이가 드러납니다. Android에서 먼저 설치와 실행을 확인하기로 한 이유와 iOS에 남겨 둔 검증 항목을 함께 정리했습니다.
 
-[개발 순서를 정한 과정과 비교 실험](docs/05-android-first.md) · [구현](examples/05-android-first/permissions.ts) · [실험 데이터](examples/05-android-first/experiment.ts) · [데모](examples/05-android-first/demo.ts) · [테스트 8개](examples/05-android-first/permissions.test.ts)
+[티스토리 5편 바로가기](https://choi-sun1.tistory.com/60) · [개발 순서를 정한 과정과 비교 실험](docs/05-android-first.md) · [구현](examples/05-android-first/permissions.ts) · [실험 데이터](examples/05-android-first/experiment.ts) · [데모](examples/05-android-first/demo.ts) · [테스트 8개](examples/05-android-first/permissions.test.ts)
 
 ```sh
 node examples/05-android-first/demo.ts

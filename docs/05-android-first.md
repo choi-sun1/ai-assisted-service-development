@@ -1,4 +1,4 @@
-[← 저장소 첫 화면](../README.md) · [구현](../examples/05-android-first/permissions.ts) · [실험 데이터](../examples/05-android-first/experiment.ts) · [데모](../examples/05-android-first/demo.ts) · [테스트 8개](../examples/05-android-first/permissions.test.ts)
+[← 저장소 첫 화면](../README.md) · [티스토리 5편 바로가기](https://choi-sun1.tistory.com/60) · [구현](../examples/05-android-first/permissions.ts) · [실험 데이터](../examples/05-android-first/experiment.ts) · [데모](../examples/05-android-first/demo.ts) · [테스트 8개](../examples/05-android-first/permissions.test.ts)
 
 # 05 · 아이폰용 앱을 빌드하기 전에 iOS 테스트가 통과했다
 
