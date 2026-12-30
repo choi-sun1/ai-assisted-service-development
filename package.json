@@ -9,6 +9,7 @@
     "demo:02": "node examples/02-app-scope/demo.ts",
     "demo:03": "node examples/03-codebase-analysis/demo.ts",
     "demo:04": "node examples/04-react-and-capacitor/demo.ts",
-    "test": "node --test examples/01-reminders/reminders.test.ts examples/02-app-scope/scope.test.ts examples/03-codebase-analysis/notice.test.ts examples/04-react-and-capacitor/attachment.test.ts"
+    "demo:05": "node examples/05-android-first/demo.ts",
+    "test": "node --test examples/01-reminders/reminders.test.ts examples/02-app-scope/scope.test.ts examples/03-codebase-analysis/notice.test.ts examples/04-react-and-capacitor/attachment.test.ts examples/05-android-first/permissions.test.ts"
   }
 }

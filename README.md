@@ -4,6 +4,26 @@
 
 모든 예제는 공개용으로 새로 작성한 TypeScript 코드와 가상 데이터를 사용합니다. Node.js 24 이상에서 외부 패키지나 계정 없이 실행할 수 있습니다.
 
+## 앱 개발일지 #05 · Android와 iOS를 동시에 개발하지 않기로 한 이유
+
+**아이폰용 앱을 빌드하기 전, Windows 노트북에서 iOS 알림 권한 테스트가 통과했습니다. 어디까지 확인한 걸까요?**
+
+독서모임 8번 회원이 iOS에서 공지 알림을 허용한 상황을 가정했습니다. 기기 등록 정보를 만드는 함수만 바꿔 두 번 실행했습니다.
+
+| 등록 정보를 만드는 방식 | 알림 권한 | Android 전용 함수 호출 | 등록 요청에 적힌 기기 |
+| --- | --- | ---: | --- |
+| 테스트용 고정 응답 | 허용 | 0회 | Android |
+| 입력받은 운영체제 사용 | 허용 | 0회 | iOS |
+
+권한과 호출 횟수만 보면 두 결과는 같습니다. **등록할 기기의 운영체제**까지 검사해야 차이가 드러납니다. Android에서 먼저 설치와 실행을 확인하기로 한 이유와 iOS에 남겨 둔 검증 항목을 함께 정리했습니다.
+
+[개발 순서를 정한 과정과 비교 실험](docs/05-android-first.md) · [구현](examples/05-android-first/permissions.ts) · [실험 데이터](examples/05-android-first/experiment.ts) · [데모](examples/05-android-first/demo.ts) · [테스트 8개](examples/05-android-first/permissions.test.ts)
+
+```sh
+node examples/05-android-first/demo.ts
+node --test examples/05-android-first/permissions.test.ts
+```
+
 ## 앱 개발일지 #04 · 웹 개발자가 React와 Capacitor로 앱을 만들기로 한 이유
 
 **파일을 누른 사람도 8번 회원, 다운로드가 끝났을 때 로그인한 사람도 8번 회원입니다. 이 파일을 열어도 될까요?**
